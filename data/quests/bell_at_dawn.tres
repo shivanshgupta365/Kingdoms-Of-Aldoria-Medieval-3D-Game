@@ -1,0 +1,105 @@
+[gd_resource type="Resource" script_class="QuestDefinition" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_definition.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/core/quest_stage_definition.gd" id="2"]
+
+[sub_resource type="Resource" id="QuestStageDefinition_0"]
+script = ExtResource("2")
+objective = "Speak with Steward Maud beside the Kingsmead well."
+required_flags = Array[String](["spoke_maud"])
+npc_flags = {"maud": "spoke_maud"}
+prompt_templates = {"spoke_maud": "Report to Steward Maud about the missing cart"}
+dialogue_by_flag = {"spoke_maud": "The north-road cart is three bells late. Question everyone who worked the road yesterday, find where it was taken, and bring our supplies home."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_1"]
+script = ExtResource("2")
+objective = "Build a full timeline with Osric, Elian, Mira, Agnes, Tomas, Alden, and Corin."
+required_flags = Array[String](["spoke_osric", "spoke_elian", "spoke_mira", "spoke_agnes", "spoke_tomas", "spoke_alden", "spoke_corin"])
+npc_flags = {"agnes": "spoke_agnes", "alden": "spoke_alden", "corin": "spoke_corin", "elian": "spoke_elian", "mira": "spoke_mira", "osric": "spoke_osric", "tomas": "spoke_tomas"}
+prompt_templates = {"spoke_agnes": "Question {name} about the missing cart", "spoke_alden": "Question {name} about the missing cart", "spoke_corin": "Question {name} about the missing cart", "spoke_elian": "Question {name} about the missing cart", "spoke_mira": "Question {name} about the missing cart", "spoke_osric": "Question {name} about the missing cart", "spoke_tomas": "Question {name} about the missing cart"}
+dialogue_by_flag = {"spoke_agnes": "Two wet travellers left the inn before moonset. One carried alder leaves on his cloak and kept asking when the provision cart departed.", "spoke_alden": "No boat crossed after dusk and the river was too high to ford. Whoever took the cart remained on the eastern bank.", "spoke_corin": "The mill wheel stopped just after midnight. In the quiet I heard a laden cart turn from the north road, then one horse return alone.", "spoke_elian": "I heard iron strike iron north of the last farm at midnight. It came from too far away to be my forge.", "spoke_mira": "The cart canvas bears my blue edge-stitch. If it was dragged through mud, that thread will identify it.", "spoke_osric": "The draft mare returned alone at dawn. Her left rein was cut cleanly, not torn on a branch.", "spoke_tomas": "I sold three flasks of lamp oil to a man using clipped northern crowns. He watched the stable while I counted them."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_2"]
+script = ExtResource("2")
+objective = "Ride north and inspect the abandoned supply cart."
+required_flags = Array[String](["cart_inspected"])
+
+[sub_resource type="Resource" id="QuestStageDefinition_3"]
+script = ExtResource("2")
+objective = "Search the wreck for the cut harness, grain trail, and Mira's torn loomcloth."
+required_flags = Array[String](["harness_examined", "grain_trail_found", "loomcloth_scrap_found"])
+
+[sub_resource type="Resource" id="QuestStageDefinition_4"]
+script = ExtResource("2")
+objective = "Ask Rowan at North Lodge to interpret the thieves' route."
+required_flags = Array[String](["spoke_rowan"])
+npc_flags = {"rowan": "spoke_rowan"}
+prompt_templates = {"spoke_rowan": "Ask Rowan to interpret the trail"}
+dialogue_by_flag = {"spoke_rowan": "Cut tack and spilled grain mean they left the road at the fork. Follow my cairn, then look for leather caught near the ravine."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_5"]
+script = ExtResource("2")
+objective = "Follow Rowan's fork marker and the broken bridle sign into Alderwood."
+required_flags = Array[String](["trail_fork_examined", "broken_bridle_found"])
+
+[sub_resource type="Resource" id="QuestStageDefinition_6"]
+script = ExtResource("2")
+objective = "Confirm the alder-ridge tracks, then ask Helena what the crushed plants reveal."
+required_flags = Array[String](["tracks_followed", "spoke_helena_tracks"])
+npc_flags = {"helena": "spoke_helena_tracks"}
+prompt_templates = {"spoke_helena_tracks": "Ask Helena to identify the crushed plants"}
+dialogue_by_flag = {"spoke_helena_tracks": "That crushed red leaf is feverroot from the wet alder ridge. The stem is still bleeding sap; the raiders crossed there after dawn."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_7"]
+script = ExtResource("2")
+objective = "Search Old Alderwatch for the raiders' fire, stolen manifest, and signal chart."
+required_flags = Array[String](["ruin_fire_examined", "stolen_manifest_found", "signal_chart_found"])
+
+[sub_resource type="Resource" id="QuestStageDefinition_8"]
+script = ExtResource("2")
+objective = "Show Alden the manifest, search the abandoned river landing, then scout both camp approaches."
+required_flags = Array[String](["spoke_alden_manifest", "river_landing_searched", "west_overlook_scouted", "east_overlook_scouted"])
+npc_flags = {"alden": "spoke_alden_manifest"}
+prompt_templates = {"spoke_alden_manifest": "Show the stolen manifest to Alden"}
+dialogue_by_flag = {"spoke_alden_manifest": "This river levy on the manifest is forged. Search the abandoned landing west of the bridge; smugglers leave a knotted reed cord when a boat is expected."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_9"]
+script = ExtResource("2")
+objective = "Enter the camp, examine its ledger and medicine cache, then have Tomas authenticate the merchant seal."
+required_flags = Array[String](["camp_ledger_read", "medicine_cache_examined", "spoke_tomas_ledger"])
+npc_flags = {"tomas": "spoke_tomas_ledger"}
+prompt_templates = {"spoke_tomas_ledger": "Ask Tomas to authenticate the ledger seal"}
+dialogue_by_flag = {"spoke_tomas_ledger": "The seal in that ledger is mine, but the wax was lifted from an old receipt. No Kingsmead merchant bought this cargo; every crate at the camp is stolen."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_10"]
+script = ExtResource("2")
+objective = "Return to the camp and recover Kingsmead's supplies by stealth or after defeating the defenders."
+required_flags = Array[String](["supplies_recovered"])
+
+[sub_resource type="Resource" id="QuestStageDefinition_11"]
+script = ExtResource("2")
+objective = "Carry the recovered evidence to Bren, Aelis, Osric, Helena, and Corin before judgement."
+required_flags = Array[String](["spoke_bren_after_recovery", "spoke_aelis_after_recovery", "spoke_osric_after_recovery", "spoke_helena_after_recovery", "spoke_corin_after_recovery"])
+npc_flags = {"aelis": "spoke_aelis_after_recovery", "bren": "spoke_bren_after_recovery", "corin": "spoke_corin_after_recovery", "helena": "spoke_helena_after_recovery", "osric": "spoke_osric_after_recovery"}
+prompt_templates = {"spoke_aelis_after_recovery": "Tell {name} what happened at the camp", "spoke_bren_after_recovery": "Tell {name} what happened at the camp", "spoke_corin_after_recovery": "Tell {name} what happened at the camp", "spoke_helena_after_recovery": "Tell {name} what happened at the camp", "spoke_osric_after_recovery": "Tell {name} what happened at the camp"}
+dialogue_by_flag = {"spoke_aelis_after_recovery": "The ledger proves their need, but they stole our seed and medicine too. Mercy must still protect the families they endangered.", "spoke_bren_after_recovery": "This was planned, not a hungry traveller's mistake. If no one answers for it, the next cart may carry people instead of grain.", "spoke_corin_after_recovery": "The seed grain came home before the next milling. Spare them or bind them, but make certain no farmer loses winter to this raid.", "spoke_helena_after_recovery": "The recovered fever medicine is sealed and sound. Desperation explains their empty jars, but it does not erase the sick children they endangered.", "spoke_osric_after_recovery": "The mare will heal. The cut tack tells me they chose speed over cruelty once the ambush was done; Maud should know that before judgement."}
+
+[sub_resource type="Resource" id="QuestStageDefinition_12"]
+script = ExtResource("2")
+objective = "Return to Steward Maud and choose mercy or Crown justice."
+required_flags = Array[String]([])
+
+[resource]
+script = ExtResource("1")
+id = "bell_at_dawn"
+title = "A Bell for Dawn"
+summary = "Kingsmead's supply cart vanished on the northern road. Question the village, read the trail through Alderwood, uncover what happened at Old Alderwatch, and decide whether justice should answer desperation with mercy or punishment."
+stages = Array[String](["Speak with Steward Maud beside the Kingsmead well.", "Build a full timeline with Osric, Elian, Mira, Agnes, Tomas, Alden, and Corin.", "Ride north and inspect the abandoned supply cart.", "Search the wreck for the cut harness, grain trail, and Mira's torn loomcloth.", "Ask Rowan at North Lodge to interpret the thieves' route.", "Follow Rowan's fork marker and the broken bridle sign into Alderwood.", "Confirm the alder-ridge tracks, then ask Helena what the crushed plants reveal.", "Search Old Alderwatch for the raiders' fire, stolen manifest, and signal chart.", "Show Alden the manifest, search the abandoned river landing, then scout both camp approaches.", "Enter the camp, examine its ledger and medicine cache, then have Tomas authenticate the merchant seal.", "Return to the camp and recover Kingsmead's supplies by stealth or after defeating the defenders.", "Carry the recovered evidence to Bren, Aelis, Osric, Helena, and Corin before judgement.", "Return to Steward Maud and choose mercy or Crown justice."])
+stage_definitions = Array[Resource]([SubResource("QuestStageDefinition_0"), SubResource("QuestStageDefinition_1"), SubResource("QuestStageDefinition_2"), SubResource("QuestStageDefinition_3"), SubResource("QuestStageDefinition_4"), SubResource("QuestStageDefinition_5"), SubResource("QuestStageDefinition_6"), SubResource("QuestStageDefinition_7"), SubResource("QuestStageDefinition_8"), SubResource("QuestStageDefinition_9"), SubResource("QuestStageDefinition_10"), SubResource("QuestStageDefinition_11"), SubResource("QuestStageDefinition_12")])
+recovery_stage = 10
+outcome_stage = 12
+allowed_outcomes = Array[String](["Mercy", "Justice"])
+outcome_npc_id = "maud"
+outcome_prompt = "Choose Kingsmead's judgement with Steward Maud"
+inactive_objective = "A quiet road awaits."
+completed_objective = "The missing supplies were returned to Kingsmead."

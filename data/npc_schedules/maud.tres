@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPCSchedule" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/npc_schedule.gd" id="1"]
+[resource]
+script = ExtResource("1")
+npc_id = "maud"
+display_name = "Steward Maud"
+role = "Village Steward"
+work_position = Vector3(2, 1, 15)
+meal_position = Vector3(-10, 1, 1)
+home_position = Vector3(15, 1, 34)
+sleep_anchor_name = "NPC Bed Anchor maud"
+home_is_indoor = true

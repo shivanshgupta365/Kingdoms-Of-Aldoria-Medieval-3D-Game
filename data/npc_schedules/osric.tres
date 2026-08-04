@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPCSchedule" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/npc_schedule.gd" id="1"]
+[resource]
+script = ExtResource("1")
+npc_id = "osric"
+display_name = "Osric"
+role = "Stablemaster"
+work_position = Vector3(40, 1, 25)
+meal_position = Vector3(3, 1, 3)
+home_position = Vector3(41, 1, 28)
+sleep_anchor_name = "NPC Bed Anchor osric"
+home_is_indoor = true

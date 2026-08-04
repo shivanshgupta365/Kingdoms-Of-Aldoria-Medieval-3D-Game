@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ModeRules" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/mode_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+mode = 0
+quests_enabled = true
+combat_enabled = true
+player_damage_enabled = true
+hostile_ai_enabled = true
+mounts_enabled = true
+peaceful_world = false

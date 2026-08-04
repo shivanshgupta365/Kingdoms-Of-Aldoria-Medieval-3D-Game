@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPCSchedule" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/npc_schedule.gd" id="1"]
+[resource]
+script = ExtResource("1")
+npc_id = "tomas"
+display_name = "Tomas"
+role = "Merchant"
+work_position = Vector3(8, 1, 5)
+meal_position = Vector3(5, 1, 2)
+home_position = Vector3(41, 1, -8)

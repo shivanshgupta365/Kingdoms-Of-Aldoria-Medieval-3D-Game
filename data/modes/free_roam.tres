@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GameMode" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/game_mode.gd" id="1"]
+[ext_resource type="Resource" path="res://data/modes/free_roam_rules.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"free_roam"
+display_name = "Free Roam"
+description = "Peaceful riding, trading, gathering, interiors, and village life."
+rules = ExtResource("2")

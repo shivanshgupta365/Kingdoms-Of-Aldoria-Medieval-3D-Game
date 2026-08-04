@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPCSchedule" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/npc_schedule.gd" id="1"]
+[resource]
+script = ExtResource("1")
+npc_id = "agnes"
+display_name = "Agnes"
+role = "Innkeeper"
+work_position = Vector3(-22, 1, -13)
+meal_position = Vector3(-6, 1, -2)
+home_position = Vector3(-24, 1, -18)
+sleep_anchor_name = "NPC Bed Anchor agnes"
+home_is_indoor = true

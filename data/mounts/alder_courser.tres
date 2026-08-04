@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="MountDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/mount_definition.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/animals/alder_courser.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "alder_courser"
+display_name = "Alder Courser"
+visual_scene = ExtResource("2")
+walk_speed = 2.2
+trot_speed = 5.8
+gallop_speed = 12.5
+max_stamina = 100.0
+walk_stride_m = 1.75
+trot_stride_m = 2.75
+gallop_stride_m = 5.8
+body_collision_size = Vector3(0.88, 1.38, 2.3)
+body_collision_offset = Vector3(0, 0.72, 0)
+neck_collision_radius = 0.24
+neck_collision_height = 0.92
+neck_collision_offset = Vector3(0, 1.13, -0.72)
+neck_collision_rotation_degrees = -52.0
+interaction_size = Vector3(1.34, 1.88, 2.82)
+interaction_offset = Vector3(0, 0.92, 0)
+navigation_radius = 0.68
+navigation_height = 1.78
+rein_hand_left_marker = &"ReinHand_R"
+rein_hand_right_marker = &"ReinHand_L"
+stirrup_foot_left_marker = &"StirrupFoot_R"
+stirrup_foot_right_marker = &"StirrupFoot_L"
+saddle_thigh_left_marker = &"SaddleThighSurface_R"
+saddle_thigh_right_marker = &"SaddleThighSurface_L"
+rider_seat_fallback = Vector3(0, 0.78, -0.42)
+max_rein_grip_error_m = 0.12
+max_stirrup_sole_error_m = 0.1
+max_pelvis_seat_error_m = 0.05
+min_thigh_saddle_clearance_m = 0.025
+max_thigh_saddle_clearance_m = 0.16

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/item_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "iron_sword"
+display_name = "Iron Arming Sword"
+description = "A balanced single-handed sword forged in Kingsmead."
+category = "weapon"
+equip_slot = "main_hand"
+value = 45
+max_stack = 1

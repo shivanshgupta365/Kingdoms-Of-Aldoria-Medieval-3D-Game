@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/item_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "hemp_rope"
+display_name = "Hemp Rope"
+description = "A weathered coil suited to travel and farm work."
+category = "resource"
+value = 6
+max_stack = 6

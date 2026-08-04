@@ -1,0 +1,14 @@
+.godot/
+.pytest_cache/
+**/__pycache__/
+*.pyc
+builds/*
+!builds/.gitkeep
+art-source/external/*.zip
+art-source/external/*.blend
+!art-source/external/riggedHorse.blend
+tests/evidence/*.log
+tests/evidence/*.json
+*.part
+*.tmp
+.DS_Store

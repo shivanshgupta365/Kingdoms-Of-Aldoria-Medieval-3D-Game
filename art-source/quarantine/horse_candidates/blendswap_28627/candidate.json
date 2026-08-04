@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "candidate_id": "blendswap-28627-horse-rigged-all-gaits",
+  "status": "awaiting_authenticated_official_download_not_accepted",
+  "production_eligible": false,
+  "reviewed_on": "2026-07-22",
+  "listing": {
+    "title": "Horse Rigged All Gaits",
+    "url": "https://blendswap.com/blend/28627",
+    "creator": "fdoss001",
+    "declared_blender_version": "2.9x",
+    "declared_renderer": "Eevee",
+    "declared_download_size_mb": 584,
+    "declared_license": "CC0",
+    "official_download_requires_account": true
+  },
+  "derivative_chain": [
+    {
+      "role": "base_horse_mesh",
+      "title": "Horse",
+      "creator": "Tarnyloo",
+      "url": "https://blendswap.com/blend/17172",
+      "declared_license": "CC-BY",
+      "declared_properties": [
+        "original medium-poly model",
+        "subdivision-ready",
+        "UV mapped",
+        "no textures"
+      ],
+      "listing_comment_triangle_count": 44800
+    },
+    {
+      "role": "rig_animation_groom_material_and_tack_setup",
+      "creator": "fdoss001",
+      "url": "https://blendswap.com/blend/28627",
+      "declared_license": "CC0"
+    }
+  ],
+  "effective_handling_license": "CC-BY",
+  "exact_cc_by_version_verified": false,
+  "proposed_attribution": "Horse base mesh by Tarnyloo; rig, animations, grooming/material, and tack setup by fdoss001. Source: BlendSwap. Licensed under CC-BY. Modified for Aldoria.",
+  "listing_derived_rig_state": {
+    "rigged": true,
+    "actions": [
+      "walk",
+      "trot",
+      "canter",
+      "gallop"
+    ],
+    "uses_nla": true,
+    "bone_count": null,
+    "root_motion": null,
+    "weight_quality": null,
+    "verified_from_binary": false
+  },
+  "listing_derived_topology_state": {
+    "triangles": 44800,
+    "triangle_count_source": "comment on base-mesh listing",
+    "vertices": null,
+    "polygons": null,
+    "quad_fraction": null,
+    "uv_layers": null,
+    "manifold": null,
+    "verified_from_binary": false
+  },
+  "known_quality_risks": [
+    "A listing comment reports incorrect body and rear motion from the top view; uploader acknowledged the feedback.",
+    "Anatomical correctness has not been independently reviewed.",
+    "Rig, topology, weights, dependencies, and embedded license notices have not been inspected.",
+    "The derivative listing's CC0 label does not remove the CC-BY obligation of its identified base mesh."
+  ],
+  "download": {
+    "retrieved": false,
+    "official_source_only": true,
+    "original_filename": null,
+    "archive_sha256": null,
+    "archive_size_bytes": null,
+    "retrieved_on": null,
+    "reason_not_retrieved": "Official BlendSwap download requires authenticated account access; no mirror or bypass was used."
+  },
+  "acceptance_blockers": [
+    "Official archive unavailable for checksum and inspection",
+    "Exact embedded license and attribution notices unverified",
+    "Topology and deformation quality unverified",
+    "Known body-motion defect not corrected",
+    "Close-range anatomical visual review not passed",
+    "Aldoria skeleton, mount-contact, LOD, material, and performance gates not passed"
+  ],
+  "production_manifest_updated": false
+}

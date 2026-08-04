@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="MountDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/mount_definition.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/animals/grey_destrier.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "grey_destrier"
+display_name = "Grey Destrier"
+visual_scene = ExtResource("2")
+walk_speed = 2.0
+trot_speed = 5.3
+gallop_speed = 11.2
+max_stamina = 115.0
+walk_stride_m = 1.85
+trot_stride_m = 2.95
+gallop_stride_m = 5.4
+body_collision_size = Vector3(1.02, 1.5, 2.42)
+body_collision_offset = Vector3(0, 0.78, 0)
+neck_collision_radius = 0.29
+neck_collision_height = 1.02
+neck_collision_offset = Vector3(0, 1.23, -0.76)
+neck_collision_rotation_degrees = -49.0
+interaction_size = Vector3(1.5, 2.04, 3.02)
+interaction_offset = Vector3(0, 1.0, 0)
+navigation_radius = 0.76
+navigation_height = 1.9
+rein_hand_left_marker = &"ReinHand_R"
+rein_hand_right_marker = &"ReinHand_L"
+stirrup_foot_left_marker = &"StirrupFoot_R"
+stirrup_foot_right_marker = &"StirrupFoot_L"
+saddle_thigh_left_marker = &"SaddleThighSurface_R"
+saddle_thigh_right_marker = &"SaddleThighSurface_L"
+rider_seat_fallback = Vector3(0, 0.84, -0.31)
+max_rein_grip_error_m = 0.12
+max_stirrup_sole_error_m = 0.1
+max_pelvis_seat_error_m = 0.05
+min_thigh_saddle_clearance_m = 0.025
+max_thigh_saddle_clearance_m = 0.16

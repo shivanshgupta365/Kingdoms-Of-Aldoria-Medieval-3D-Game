@@ -1,0 +1,53 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Kingdoms of Aldoria"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+boot_splash/bg_color=Color(0.027, 0.024, 0.019, 1)
+
+[audio]
+
+default_bus_layout="res://data/default_bus_layout.tres"
+
+[autoload]
+
+GameFlow="*res://scripts/autoload/game_flow.gd"
+SaveService="*res://scripts/autoload/save_service.gd"
+QuestService="*res://scripts/autoload/quest_service.gd"
+WorldClock="*res://scripts/autoload/world_clock.gd"
+AudioService="*res://scripts/autoload/audio_service.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[physics]
+
+3d/default_gravity=19.6
+
+[rendering]
+
+textures/vram_compression/import_s3tc_bptc=false
+textures/vram_compression/import_etc2_astc=true
+environment/ssao/quality=0
+environment/ssao/blur_passes=1
+environment/ssil/quality=0
+environment/ssil/blur_passes=1
+environment/defaults/default_clear_color=Color(0.075, 0.086, 0.082, 1)
+anti_aliasing/quality/use_taa=true
+occlusion_culling/use_occlusion_culling=true

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPCSchedule" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/npc_schedule.gd" id="1"]
+[resource]
+script = ExtResource("1")
+npc_id = "aelis"
+display_name = "Aelis"
+role = "Farmer"
+work_position = Vector3(-42, 1, 62)
+meal_position = Vector3(-6, 1, 3)
+home_position = Vector3(-45, 1, 31)
+sleep_anchor_name = "NPC Bed Anchor aelis"
+home_is_indoor = true

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/item_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "round_shield"
+display_name = "Oak Heater Shield"
+description = "Curved oak boards faced with hide and an iron boss."
+category = "shield"
+equip_slot = "off_hand"
+value = 32
+max_stack = 1
